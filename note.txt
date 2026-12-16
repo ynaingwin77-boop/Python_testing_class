@@ -1,0 +1,17 @@
+# context 
+
+Student attendance and Uni management system
+Main Features--> CRUD Student , CRUD Post about Uni report 0r urgent , Can search class by (Year , Major , Sem), Auto calculate percentage once
+check the box click , can view like lowest att student - highest and one who are not full 75% , 
+
+Solve --> Organize uni info in one place like urgent info including club member calling ,etc . Lecturer can see the student who are not attending the class normally 
+
+# Essential table 
+
+Student
+Teacher / Lecturer
+class
+attendance
+Subject 
+
+
